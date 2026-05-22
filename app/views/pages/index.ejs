@@ -1,0 +1,25 @@
+<body>
+    <form method="post" action="/nota">
+
+            <label for="nota1">Digite a primeira nota:</label><br>
+            <input type="text"  name="nota1" id="nota1" value="<%= valor.nota1 %>"><br>
+
+            <label for="nota2">Digite a sengunda nota:</label><br>
+            <input type="text" name="nota2" id="nota2" value="<%= valor.nota2 %>"><br>
+
+            <input type="submit" value="Calcular">
+    </form>
+    
+    <% if(retorno){ %><!---caso retorno tenha conteudo  --> 
+
+        <h3>Resultado:</h3>
+        <span><%= retorno.conceito %></span>
+        
+    <% }else{ %>
+
+        <h3>Não temos dados de retorno</h3>
+
+    <% } %>
+
+
+</body>
